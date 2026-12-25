@@ -1,15 +1,22 @@
-# Dataset URL: https://www.kaggle.com/datasets/rabieelkharoua/consumer-electronics-sales-dataset
-Publisher: rabieelkharoua
-Date accessed: 25 Dec 2026
-File name: consumer_electronics_sales_data.csv
-Rows: 9,000, columns: 9
-Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
-Licence Link: https://creativecommons.org/licenses/by/4.0/
-Attribution: "Predict Consumer Electronics Sales Dataset" by rabieelkharoua
-Student ID: D0 = 9
-Track: ODD (Consumer Electronics Sales & Purchase Intention)
-Columns (9): ProductID, ProductCategory, ProductBrand, ProductPrice, CustomerAge,
-CustomerGender, PurchaseFrequency, CustomerSatisfaction, PurchaseIntent
+# GlobalMart Omnichannel Intelligence Platform: 6DATA006W.1 CW2
+
+## Student and track
+- **Student ID:** <W2120549> (D0 = 9)
+- **Allocated track:** ODD (Consumer Electronics Sales & Purchase Intention)
+
+## Dataset provenance
+- **Dataset:** Predict Consumer Electronics Sales Dataset
+- **URL:** https://www.kaggle.com/datasets/rabieelkharoua/consumer-electronics-sales-dataset
+- **Publisher:** rabieelkharoua
+- **Date accessed:** 25 December 2026
+- **File name:** consumer_electronics_sales_data.csv
+- **Rows / columns:** 9,000 rows, 9 columns
+- **Columns:** ProductID, ProductCategory, ProductBrand, ProductPrice, CustomerAge, CustomerGender, PurchaseFrequency, CustomerSatisfaction, PurchaseIntent
+- **Observed facts:** no null values; ProductID unique (9,000 of 9,000); PurchaseIntent 5,098 yes / 3,902 no
+- **Licence:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+- **Licence link:** https://creativecommons.org/licenses/by/4.0/
+- **Licence checked on:** 25 December 2026
+- **Attribution:** "Predict Consumer Electronics Sales Dataset" by rabieelkharoua, Kaggle
 
 ## Dataset download (reproducible)
 
