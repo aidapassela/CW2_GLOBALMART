@@ -1,7 +1,7 @@
 # GlobalMart Omnichannel Intelligence Platform: 6DATA006W.1 CW2
 
 ## Student and track
-- **Student ID:** <W2120549> (D0 = 9)
+- **Student ID:** W2120549 (D0 = 9)
 - **Allocated track:** ODD (Consumer Electronics Sales & Purchase Intention)
 
 ## Dataset provenance
